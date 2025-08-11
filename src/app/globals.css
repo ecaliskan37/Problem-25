@@ -1,17 +1,2 @@
 @import 'tailwindcss';
 @custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
-
-@media (prefers-color-scheme: dark) {
-  /* when system appear dark */
-  body {
-    background-color: black; /* color background in black */
-  }
-}
-
-:root {
-  --background: light;
-}
-
-.theme-dark {
-  --background: black;
-}

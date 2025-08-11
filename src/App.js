@@ -18,19 +18,22 @@ export default function LandingPage() {
     }
   }, [button])
 
-  useEffect(() => {
-    // let bodyClassList = document.body.classList
-    // if (input) {
-    //   bodyClassList.remove('light')
-    //   bodyClassList.add('data-theme', 'dark')
-    // } else {
-    //   bodyClassList.remove('dark')
-    //   bodyClassList.add('data-theme', 'light')
-    // }
-  }, [input])
+  // useEffect(() => {
+  //   // let bodyClassList = document.body.classList
+  //   // if (input) {
+  //   //   bodyClassList.remove('light')
+  //   //   bodyClassList.add('data-theme', 'dark')
+  //   // } else {
+  //   //   bodyClassList.remove('dark')
+  //   //   bodyClassList.add('data-theme', 'light')
+  //   // }
+  // }, [input])
 
   return (
-    <div data-theme={input ? 'dark' : 'light'}>
+    <div
+      data-theme={input ? 'dark' : 'light'}
+      className="dark:bg-black bg:white"
+    >
       <div className="relative pt-14 sm:w-sm md:w-md lg:w-lg" ref={divRef}>
         <div>
           <label className="inline-flex items-center cursor-pointer">
